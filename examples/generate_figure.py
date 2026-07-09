@@ -18,7 +18,7 @@ import os
 import numpy as np
 import matplotlib.pyplot as plt
 
-from synthetic_demo import (
+from examples.synthetic_demo import (
     FS, generate_example_signal, generate_example_mixture,
     bandpass_filter, instantaneous_phase, simulate_events,
 )
